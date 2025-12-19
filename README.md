@@ -1,0 +1,2 @@
+# EMZ
+はじめてのDiscord Bot
